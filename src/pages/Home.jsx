@@ -8,6 +8,7 @@ import SectionTitle from '../components/SectionTitle'
 import CtaBand from '../components/CtaBand'
 import { WhatsAppIcon } from '../components/BrandIcons'
 import { images } from '../config/images'
+import { asset, logo } from '../config/assets'
 import { whatsappLink } from '../config/site'
 import { differentials, services, gallery, transformations } from '../config/content'
 
@@ -58,7 +59,9 @@ export default function Home() {
                 </text>
               </svg>
             </span>
-            <span className="hero__badge-n">N</span>
+            <span className="hero__badge-n">
+              <img src={asset(logo.monogram)} alt="" width="400" height="319" />
+            </span>
           </div>
         </div>
 

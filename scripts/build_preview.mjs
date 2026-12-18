@@ -26,13 +26,21 @@ const map = Object.fromEntries(
   ]),
 )
 
+const assets = Object.fromEntries(
+  ['logo-monograma.webp', 'logo-texto.webp', 'logo-completo.webp'].map((f) => [
+    `/${f}`,
+    `data:image/webp;base64,${readFileSync(`public/${f}`).toString('base64')}`,
+  ]),
+)
+
 let html = readFileSync(out, 'utf8')
 html = html.replace(/<link rel="preload" as="image"[\s\S]*?\/>\s*/, '')
 html = html.replace(
-  'href="/favicon.svg"',
-  `href="data:image/svg+xml;base64,${readFileSync('public/favicon.svg').toString('base64')}"`,
+  'href="/favicon.png"',
+  `href="data:image/png;base64,${readFileSync('public/favicon.png').toString('base64')}"`,
 )
-html = html.replace('<head>', `<head>\n<script>window.__IMG=${JSON.stringify(map)}</script>`)
+html = html.replace(/<link rel="apple-touch-icon"[^>]*>\s*/, '')
+html = html.replace('<head>', `<head>\n<script>window.__IMG=${JSON.stringify(map)};window.__ASSETS=${JSON.stringify(assets)}</script>`)
 const target = 'preview/nilton-mega-hair-previa.html'
 writeFileSync(target, html)
 console.log(`${target}: ${(html.length / 1024 / 1024).toFixed(2)} MB`, Object.keys(map).length, 'imagens')

@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer__top">
           <div className="footer__brand">
-            <Logo />
+            <Logo variant="full" />
             <p>Especialista em extensão capilar. Método exclusivo, fita invisível e confecção de Mega Hair com acabamento de alto padrão.</p>
             <div className="footer__social">
               <a href={instagramLink} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><InstagramIcon size={18} /></a>

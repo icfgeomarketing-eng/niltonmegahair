@@ -372,29 +372,38 @@ em {
   z-index: 2;
 }
 .logo__mark {
-  width: 40px;
-  height: 40px;
+  width: auto;
+  height: 46px;
+  transition: height 0.5s var(--ease);
 }
 .logo__text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1;
+  width: auto;
+  height: 30px;
+  transition: height 0.5s var(--ease);
 }
-.logo__name {
-  font-family: var(--font-display);
-  font-size: 25px;
-  font-weight: 500;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  color: var(--white);
+.header--solid .logo__mark {
+  height: 40px;
 }
-.logo__sub {
-  margin-top: 5px;
-  font-size: 9.5px;
-  font-weight: 600;
-  letter-spacing: 0.56em;
-  text-transform: uppercase;
-  color: var(--gold);
+.header--solid .logo__text {
+  height: 27px;
+}
+.logo--full {
+  display: inline-block;
+}
+.logo__full {
+  width: 190px;
+  height: auto;
+}
+@media (max-width: 420px) {
+  .logo {
+    gap: 9px;
+  }
+  .logo__mark {
+    height: 40px;
+  }
+  .logo__text {
+    height: 26px;
+  }
 }
 
 .header__nav {
@@ -657,15 +666,18 @@ em {
   letter-spacing: 0.34em;
 }
 .hero__badge-n {
-  width: 62px;
-  height: 62px;
+  width: 66px;
+  height: 66px;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font-family: var(--font-display);
-  font-size: 34px;
-  color: var(--black);
-  background: var(--gold-grad);
+  background: rgba(8, 8, 8, 0.78);
+  border: 1px solid rgba(229, 204, 145, 0.55);
+  backdrop-filter: blur(4px);
+}
+.hero__badge-n img {
+  width: 42px;
+  height: auto;
 }
 @keyframes spin {
   to {
@@ -746,9 +758,11 @@ em {
     right: var(--pad);
   }
   .hero__badge-n {
-    width: 46px;
-    height: 46px;
-    font-size: 26px;
+    width: 50px;
+    height: 50px;
+  }
+  .hero__badge-n img {
+    width: 32px;
   }
   .hero__badge-ring text {
     font-size: 10px;
