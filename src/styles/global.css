@@ -717,6 +717,14 @@ em {
     padding-top: 46vh;
     padding-bottom: 32px;
   }
+  .hero__eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    gap: 10px;
+  }
+  .hero__eyebrow::before {
+    width: 24px;
+  }
   .hero__title {
     font-size: clamp(40px, 11vw, 64px);
   }
