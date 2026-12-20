@@ -26,7 +26,7 @@ export default function About() {
             <Reveal>
               <p className="eyebrow">Sobre Nilton</p>
               <h1 className="page-hero__title">
-                Expertise, técnica e <em>paixão</em> pela extensão capilar.
+                Experiência, cuidado e <em>paixão</em> pelo Mega Hair.
               </h1>
             </Reveal>
             <Reveal delay={120}>
