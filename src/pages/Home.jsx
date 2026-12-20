@@ -168,8 +168,8 @@ export default function Home() {
           <div className="featured__grid">
             {[
               { ...services[2], title: 'Aplicação de Mega Hair' },
-              { ...services[0], title: 'Técnica de Fita Invisível' },
-              { ...services[1], title: 'Confecção de Extensões' },
+              { ...services[0], title: 'Técnica de Fita Invisível', image: images.confeccao },
+              { ...services[1], title: 'Confecção de Extensões', image: images.fitaInvisivel },
               services[3],
             ].map((s, i) => (
               <Reveal key={s.slug} delay={i * 90} className={`feature-card feature-card--${i + 1}`}>
