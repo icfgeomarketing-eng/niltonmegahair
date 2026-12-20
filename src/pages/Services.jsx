@@ -7,7 +7,7 @@ import Button from '../components/Button'
 import SectionTitle from '../components/SectionTitle'
 import { WhatsAppIcon, InstagramIcon } from '../components/BrandIcons'
 import { images } from '../config/images'
-import { site, whatsappLink, instagramLink } from '../config/site'
+import { site, whatsappLink, instagramLink, mapsLink } from '../config/site'
 import { services, courseTopics } from '../config/content'
 
 export default function Services() {
@@ -15,7 +15,7 @@ export default function Services() {
     <>
       <Seo
         title="Serviços e Cursos de Mega Hair"
-        description="Fita invisível, confecção de Mega Hair, extensão capilar e cursos profissionais. Atendimento em Fortaleza e Boa Viagem – CE. Agende pelo WhatsApp."
+        description="Fita invisível, confecção de Mega Hair, extensão capilar e cursos profissionais. Atendimento na Aldeota, em Fortaleza – CE. Agende pelo WhatsApp."
         path="/servicos"
       />
 
@@ -127,7 +127,7 @@ export default function Services() {
           <SectionTitle
             eyebrow="Contato"
             title={<>Agende sua <em>avaliação.</em></>}
-            lead="Atendimento com hora marcada em Fortaleza e Boa Viagem. Fale diretamente pelo WhatsApp."
+            lead="Atendimento com hora marcada no estúdio, na Aldeota, em Fortaleza. Fale diretamente pelo WhatsApp."
           />
           <div className="contact__grid">
             {site.locations.map((l, i) => (
@@ -135,10 +135,20 @@ export default function Services() {
                 <span className="loc-card__state">{l.state}</span>
                 <h3>{l.city}</h3>
                 <ul>
-                  <li><MapPin size={16} strokeWidth={1.5} aria-hidden="true" />{l.address}</li>
+                  <li>
+                    <MapPin size={16} strokeWidth={1.5} aria-hidden="true" />
+                    <span>
+                      {l.address}
+                      <br />
+                      {l.district} – {l.city}/{l.state}
+                    </span>
+                  </li>
                   <li><Clock size={16} strokeWidth={1.5} aria-hidden="true" />{l.hours}</li>
                   <li><Phone size={16} strokeWidth={1.5} aria-hidden="true" />{site.phoneDisplay}</li>
                 </ul>
+                <a className="loc-card__map" href={mapsLink(l)} target="_blank" rel="noopener noreferrer">
+                  Ver no mapa <ArrowUpRight size={15} strokeWidth={1.5} aria-hidden="true" />
+                </a>
               </Reveal>
             ))}
             <Reveal delay={200} className="contact-panel">

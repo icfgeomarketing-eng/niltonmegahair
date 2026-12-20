@@ -33,7 +33,7 @@ export default function Footer() {
               {site.locations.map((l) => (
                 <li key={l.city} className="footer__loc">
                   <MapPin size={15} strokeWidth={1.5} aria-hidden="true" />
-                  <span>{l.city} – {l.state}<small>{l.address}</small></span>
+                  <span>{l.city} – {l.state}<small>{l.address} – {l.district}</small></span>
                 </li>
               ))}
               <li className="footer__loc">
@@ -46,7 +46,7 @@ export default function Footer() {
 
         <div className="footer__bottom">
           <p>© {new Date().getFullYear()} {site.name}. Todos os direitos reservados.</p>
-          <p>Fortaleza · Boa Viagem — Ceará</p>
+          <p>Aldeota · Fortaleza — Ceará</p>
         </div>
       </div>
       <div className="footer__wordmark" aria-hidden="true">Nilton</div>

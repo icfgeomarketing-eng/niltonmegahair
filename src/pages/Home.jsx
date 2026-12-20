@@ -20,7 +20,7 @@ export default function Home() {
     <>
       <Seo
         title="Especialista em Extensão Capilar em Fortaleza"
-        description="Extensão capilar com excelência e naturalidade. Método exclusivo, fita invisível, confecção de Mega Hair e cursos. Fortaleza e Boa Viagem – CE."
+        description="Extensão capilar com excelência e naturalidade. Método exclusivo, fita invisível, confecção de Mega Hair e cursos. Aldeota, Fortaleza – CE."
         path="/"
       />
 
@@ -67,7 +67,7 @@ export default function Home() {
         </div>
 
         <div className="hero__foot container">
-          <span className="hero__places">Fortaleza – CE &nbsp;·&nbsp; Boa Viagem – CE</span>
+          <span className="hero__places">Aldeota &nbsp;·&nbsp; Fortaleza – CE</span>
           <a href="#especialista" className="hero__scroll">
             Role <ArrowDown size={14} strokeWidth={1.5} />
           </a>

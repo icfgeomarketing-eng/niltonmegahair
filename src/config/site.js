@@ -28,18 +28,13 @@ export const site = {
   // [SUBSTITUIR] Perfil do Instagram (sem @)
   instagram: 'niltonmegahair',
 
-  // [SUBSTITUIR] Endereços completos e horários
+  // Endereço do estúdio e horários
   locations: [
     {
       city: 'Fortaleza',
       state: 'CE',
-      address: 'Endereço completo a definir',
-      hours: 'Atendimento com hora marcada',
-    },
-    {
-      city: 'Boa Viagem',
-      state: 'CE',
-      address: 'Endereço completo a definir',
+      address: 'Rua José Vilar, 901',
+      district: 'Aldeota',
       hours: 'Atendimento com hora marcada',
     },
   ],
@@ -47,6 +42,11 @@ export const site = {
 
 export const whatsappLink = (message = site.whatsappMessage) =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`
+
+export const mapsLink = (l) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+    `${l.address}, ${l.district}, ${l.city} - ${l.state}`,
+  )}`
 
 export const instagramLink = `https://instagram.com/${site.instagram}`
 

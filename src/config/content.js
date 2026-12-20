@@ -123,7 +123,7 @@ export const about = {
     'Nilton é especialista em extensão capilar e dedica seu trabalho a um objetivo claro: entregar comprimento e volume com um resultado tão natural que pareça ter nascido com você.',
   story: [
     'Sua trajetória foi construída dentro do universo do Mega Hair, com foco absoluto em técnica. Ao longo do caminho, Nilton desenvolveu um método próprio de aplicação, que une precisão, conforto e acabamento invisível.',
-    'Hoje, além de atender clientes em Fortaleza e Boa Viagem, ele também confecciona as próprias peças e compartilha seu conhecimento em cursos para profissionais que querem elevar o padrão do seu trabalho.',
+    'Hoje, além de atender clientes em seu estúdio em Fortaleza, ele também confecciona as próprias peças e compartilha seu conhecimento em cursos para profissionais que querem elevar o padrão do seu trabalho.',
   ],
   // [SUBSTITUIR] Frase de assinatura — confirme com o Nilton.
   quote: 'Uma boa extensão não se percebe. Ela só se sente — na confiança de quem a usa.',
