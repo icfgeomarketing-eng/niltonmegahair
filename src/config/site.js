@@ -15,15 +15,15 @@ export const site = {
   // [SUBSTITUIR] domínio definitivo (usado em SEO / compartilhamento)
   url: 'https://niltonmegahair.pages.dev',
 
-  // [SUBSTITUIR] Número com DDI + DDD, só dígitos. Ex.: 5585988887777
-  whatsapp: '5585999999999',
+  // Número com DDI + DDD, só dígitos. Ex.: 5585988887777
+  whatsapp: '558594228181',
   whatsappMessage:
     'Olá, Nilton! Vim pelo site e gostaria de agendar uma avaliação de Mega Hair.',
   courseMessage:
     'Olá, Nilton! Vim pelo site e tenho interesse nos cursos de Mega Hair.',
 
-  // [SUBSTITUIR] Telefone exibido no site
-  phoneDisplay: '(85) 99999-9999',
+  // Telefone exibido no site
+  phoneDisplay: '(85) 9422-8181',
 
   // [SUBSTITUIR] Perfil do Instagram (sem @)
   instagram: 'niltonmegahair',
