@@ -41,12 +41,8 @@ export default function About() {
 
           <Reveal className="about-hero__media" delay={80}>
             <div className="about-hero__photo">
-              <Img image={images.niltonLiso} priority sizes="(max-width: 900px) 92vw, 42vw" />
+              <Img image={images.heroNilton} priority sizes="(max-width: 900px) 92vw, 42vw" />
             </div>
-            <div className="about-hero__small">
-              <Img image={images.heroNilton} sizes="(max-width: 900px) 40vw, 16vw" />
-            </div>
-            <span className="about-hero__vertical">Nilton Mega Hair</span>
           </Reveal>
         </div>
       </section>
