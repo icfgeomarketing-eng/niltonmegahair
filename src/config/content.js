@@ -75,7 +75,7 @@ export const services = [
 ]
 
 export const gallery = [
-  { image: images.ondasMel, label: 'Ondas iluminadas', span: 'tall' },
+  { image: images.niltonLiso, label: 'Liso com volume', span: 'tall' },
   { image: images.loiroIluminado, label: 'Loiro iluminado' },
   { image: images.castanhoEscuro, label: 'Castanho profundo' },
   { image: images.heroNilton, label: 'Finalização no estúdio', span: 'tall' },
