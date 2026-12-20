@@ -16,14 +16,14 @@ export const site = {
   url: 'https://niltonmegahair.pages.dev',
 
   // Número com DDI + DDD, só dígitos. Ex.: 5585988887777
-  whatsapp: '558594228181',
+  whatsapp: '558881304728',
   whatsappMessage:
     'Olá, Nilton! Vim pelo site e gostaria de agendar uma avaliação de Mega Hair.',
   courseMessage:
     'Olá, Nilton! Vim pelo site e tenho interesse nos cursos de Mega Hair.',
 
   // Telefone exibido no site
-  phoneDisplay: '(85) 9422-8181',
+  phoneDisplay: '(88) 8130-4728',
 
   // [SUBSTITUIR] Perfil do Instagram (sem @)
   instagram: 'niltonmegahair',
