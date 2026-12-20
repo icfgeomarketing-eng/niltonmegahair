@@ -93,7 +93,7 @@ export default function Home() {
         <div className="container authority__grid">
           <Reveal className="authority__media">
             <div className="frame">
-              <Img image={images.niltonLiso} sizes="(max-width: 900px) 90vw, 40vw" />
+              <Img image={images.niltonOndasEscuras} sizes="(max-width: 900px) 90vw, 40vw" />
             </div>
             <div className="authority__caption">
               <span>Nilton</span>

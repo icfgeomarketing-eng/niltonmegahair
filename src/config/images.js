@@ -18,6 +18,13 @@ export const images = {
     h: 2000,
     alt: 'Nilton ajustando extensão capilar lisa e volumosa em cliente',
   },
+  niltonOndasEscuras: {
+    file: 'nilton-ondas-escuras',
+    widths: [480, 960, 1440],
+    w: 1500,
+    h: 2000,
+    alt: 'Nilton finalizando mega hair longo, escuro e ondulado em cliente',
+  },
   ondasMel: {
     file: 'ondas-mel',
     widths: [480, 900],

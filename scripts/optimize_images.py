@@ -27,6 +27,7 @@ CROPS = {
     "depois-2": ("3.jpg", (452, 405, 851, 1194)),
     "ondas-mel": ("5.jpg", (0, 288, 900, 1221)),
     "nilton-liso": ("4.jpg", None),
+    "nilton-ondas-escuras": ("12.jpg", None),
     "fita-invisivel": ("6.jpg", None),
     "confeccao": ("7.jpg", None),
     "loiro-iluminado": ("8.png", None),
