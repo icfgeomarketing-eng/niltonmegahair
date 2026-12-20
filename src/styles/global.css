@@ -846,25 +846,38 @@ em {
   position: absolute;
   right: -28px;
   bottom: 40px;
-  background: var(--black);
+  background: linear-gradient(160deg, #141414 0%, var(--black) 70%);
   color: var(--white);
-  padding: 22px 28px;
+  padding: 22px 32px 24px;
   display: flex;
   flex-direction: column;
-  line-height: 1.2;
+  line-height: 1.1;
+  border-radius: 18px;
+  border: 1px solid rgba(229, 204, 145, 0.55);
+  box-shadow:
+    0 0 0 4px rgba(201, 164, 92, 0.1),
+    0 0 28px rgba(201, 164, 92, 0.45),
+    0 18px 40px -12px rgba(201, 164, 92, 0.55);
 }
 .authority__caption span {
   font-family: var(--font-display);
-  font-size: 30px;
+  font-size: 44px;
+  font-weight: 600;
   font-style: italic;
-  color: var(--gold-light);
+  background: var(--gold-grad-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 10px rgba(229, 204, 145, 0.35));
+  padding-right: 0.08em;
 }
 .authority__caption small {
-  margin-top: 6px;
-  font-size: 10px;
+  margin-top: 8px;
+  font-size: 10.5px;
+  font-weight: 600;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: var(--gray);
+  color: rgba(255, 255, 255, 0.82);
 }
 .authority__text .section-title {
   margin-bottom: 32px;
@@ -908,9 +921,13 @@ em {
     margin: 0 22px 0 22px;
   }
   .authority__caption {
-    right: -22px;
+    right: -14px;
     bottom: 24px;
-    padding: 16px 20px;
+    padding: 16px 22px 18px;
+    border-radius: 14px;
+  }
+  .authority__caption span {
+    font-size: 36px;
   }
   .authority__pillars {
     grid-template-columns: 1fr;
