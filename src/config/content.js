@@ -9,7 +9,7 @@ import { videos } from './assets'
 export const differentials = [
   {
     icon: 'Gem',
-    title: 'Método Exclusivo',
+    title: 'Método Hair Slim',
     text: 'Um protocolo próprio de aplicação, pensado para conforto, durabilidade e um resultado que se integra ao seu cabelo.',
   },
   {
