@@ -88,8 +88,7 @@ export const transformations = [
   { before: images.antes2, after: images.depois2, caption: 'Volume, comprimento e iluminação' },
 ]
 
-// [SUBSTITUIR] Preencha com dados reais. Enquanto estiver "—", o número
-// aparece como espaço reservado na página Sobre.
+// Números da página Sobre. Enquanto todos estiverem "—", o bloco fica oculto.
 export const aboutStats = [
   { value: '—', label: 'Anos de experiência' },
   { value: '—', label: 'Clientes atendidas' },

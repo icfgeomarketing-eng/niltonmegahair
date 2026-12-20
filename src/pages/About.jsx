@@ -67,17 +67,19 @@ export default function About() {
           </div>
         </div>
 
-        {/* Dados reais a preencher em config/content.js (aboutStats) */}
-        <div className="container">
-          <div className="stats">
-            {aboutStats.map((s, i) => (
-              <Reveal key={s.label} delay={i * 90} className="stat">
-                <span className={`stat__value ${s.value === '—' ? 'stat__value--pending' : ''}`}>{s.value}</span>
-                <span className="stat__label">{s.label}</span>
-              </Reveal>
-            ))}
+        {/* Números (anos, clientes, alunos): preencha `aboutStats` em config/content.js para exibir */}
+        {aboutStats.some((s) => s.value !== '—') && (
+          <div className="container">
+            <div className="stats">
+              {aboutStats.map((s, i) => (
+                <Reveal key={s.label} delay={i * 90} className="stat">
+                  <span className="stat__value">{s.value}</span>
+                  <span className="stat__label">{s.label}</span>
+                </Reveal>
+              ))}
+            </div>
           </div>
-        </div>
+        )}
       </section>
 
       {/* ---------- MÉTODO ---------- */}
