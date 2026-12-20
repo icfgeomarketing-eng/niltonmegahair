@@ -33,6 +33,11 @@ const assets = Object.fromEntries(
   ]),
 )
 
+assets['/videos/acabamento-fita.mp4'] =
+  `data:video/mp4;base64,${readFileSync('public/videos/acabamento-fita.mp4').toString('base64')}`
+assets['/videos/acabamento-fita-poster.webp'] =
+  `data:image/webp;base64,${readFileSync('public/videos/acabamento-fita-poster.webp').toString('base64')}`
+
 let html = readFileSync(out, 'utf8')
 html = html.replace(/<link rel="preload" as="image"[\s\S]*?\/>\s*/, '')
 html = html.replace(

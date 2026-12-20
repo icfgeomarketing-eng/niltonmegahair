@@ -1,4 +1,4 @@
-import { Gem, Award, Sparkles, Scissors, ArrowUpRight, ArrowDown } from 'lucide-react'
+import { Gem, Award, Sparkles, Scissors, ArrowUpRight, ArrowDown, Check } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import Seo from '../components/Seo'
 import Img from '../components/Img'
@@ -8,7 +8,8 @@ import SectionTitle from '../components/SectionTitle'
 import CtaBand from '../components/CtaBand'
 import { WhatsAppIcon } from '../components/BrandIcons'
 import { images } from '../config/images'
-import { asset, logo } from '../config/assets'
+import { asset, logo, videos } from '../config/assets'
+import LoopVideo from '../components/LoopVideo'
 import { whatsappLink } from '../config/site'
 import { differentials, services, gallery, transformations } from '../config/content'
 
@@ -217,6 +218,32 @@ export default function Home() {
                 <p className="ba__caption">{t.caption}</p>
               </Reveal>
             ))}
+          </div>
+
+          {/* Vídeo do acabamento — arquivo em public/videos, configurado em config/assets.js */}
+          <div className="finish">
+            <Reveal className="finish__text">
+              <p className="eyebrow">Acabamento</p>
+              <h3 className="finish__title">
+                O acabamento, <em>de perto.</em>
+              </h3>
+              <p className="finish__lead">
+                Fita rente à raiz, fios alinhados e uma transição que não se percebe. É assim que o método garante
+                naturalidade até para quem olha bem de perto.
+              </p>
+              <ul className="finish__points">
+                <li><Check size={15} strokeWidth={2} aria-hidden="true" /> Fita fina e rente ao couro cabeludo</li>
+                <li><Check size={15} strokeWidth={2} aria-hidden="true" /> Transição invisível entre os fios</li>
+                <li><Check size={15} strokeWidth={2} aria-hidden="true" /> Movimento e caimento naturais</li>
+              </ul>
+              <Button to="/servicos#fita-invisivel" variant="outline">Conheça a fita invisível</Button>
+            </Reveal>
+            <Reveal delay={150} className="finish__media">
+              <div className="finish__frame">
+                <LoopVideo video={videos.acabamentoFita} />
+                <span className="finish__tag"><span className="finish__dot" aria-hidden="true" /> Acabamento real</span>
+              </div>
+            </Reveal>
           </div>
         </div>
       </section>

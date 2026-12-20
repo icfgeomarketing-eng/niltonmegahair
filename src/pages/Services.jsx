@@ -1,6 +1,7 @@
 import { Check, MapPin, Clock, Phone, GraduationCap, ArrowUpRight } from 'lucide-react'
 import Seo from '../components/Seo'
 import Img from '../components/Img'
+import LoopVideo from '../components/LoopVideo'
 import Reveal from '../components/Reveal'
 import Button from '../components/Button'
 import SectionTitle from '../components/SectionTitle'
@@ -54,6 +55,12 @@ export default function Services() {
               <Reveal className="svc__media">
                 <Img image={s.image} sizes="(max-width: 900px) 92vw, 44vw" />
                 <span className="svc__num" aria-hidden="true">{s.number}</span>
+                {s.video && (
+                  <div className="svc__video">
+                    <LoopVideo video={s.video} />
+                    <span>Acabamento real</span>
+                  </div>
+                )}
               </Reveal>
               <Reveal className="svc__body" delay={120}>
                 <p className="eyebrow">{s.course ? 'Formação profissional' : 'Serviço'}</p>

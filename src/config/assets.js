@@ -12,3 +12,14 @@ export const logo = {
   full: '/logo-completo.webp', // 680 x 659
   alt: 'Nilton Hair Extensions',
 }
+
+/** Vídeos (public/videos). Para trocar, substitua os arquivos mantendo os nomes. */
+export const videos = {
+  acabamentoFita: {
+    src: '/videos/acabamento-fita.mp4',
+    poster: '/videos/acabamento-fita-poster.webp',
+    w: 576,
+    h: 1024,
+    alt: 'Vídeo mostrando de perto o acabamento da fita invisível rente à raiz',
+  },
+}

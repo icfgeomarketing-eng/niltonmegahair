@@ -4,6 +4,7 @@
  * nada aqui inventa tempo de experiência, prêmios ou certificações.
  */
 import { images } from './images'
+import { videos } from './assets'
 
 export const differentials = [
   {
@@ -38,6 +39,7 @@ export const services = [
       'Técnica de extensão capilar que prioriza a discrição: mechas finas e planas, aplicadas rente à raiz, que acompanham o movimento natural do cabelo e permanecem imperceptíveis ao toque e ao olhar.',
     points: ['Acabamento discreto', 'Sensação de leveza', 'Movimento natural'],
     image: images.fitaInvisivel,
+    video: videos.acabamentoFita, // vídeo sobreposto à foto na página Serviços
   },
   {
     slug: 'confeccao',
