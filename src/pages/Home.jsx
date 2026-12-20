@@ -107,7 +107,8 @@ export default function Home() {
             <Reveal delay={100}>
               <p className="lead">
                 Nilton é especialista em extensão capilar e trata cada aplicação como um trabalho autoral. Seu
-                método exclusivo nasce de um olhar técnico apurado e de uma atenção obsessiva aos detalhes.
+                método exclusivo, o <strong className="brand-method">Método Hair Slim</strong>, nasce de um olhar
+                técnico apurado e de uma atenção obsessiva aos detalhes.
               </p>
               <p>
                 Da escolha da cor ao caimento final, tudo é planejado para que a extensão se integre ao seu cabelo

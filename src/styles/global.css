@@ -882,6 +882,10 @@ em {
 .authority__text .section-title {
   margin-bottom: 32px;
 }
+.brand-method {
+  font-weight: 700;
+  color: var(--gold-deep);
+}
 .authority__text p + p {
   margin-top: 18px;
 }
